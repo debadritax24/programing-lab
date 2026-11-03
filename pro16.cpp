@@ -10,7 +10,8 @@ public:
 }
 complex(double r,double i){
     real=r;
-    imag=i;
+    imag=i;0
+    
 }   
 complex operator+(complex c){
     complex res;
